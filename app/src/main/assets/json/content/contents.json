@@ -1,0 +1,671 @@
+{
+  "items": [
+    {
+      "title": "* \n* * \n* * * \n* * * * \n* * * * * ",
+      "category": "1",
+      "details": "def main():\n    rows = 5  # Number of rows in the pattern\n\n    # Outer loop to iterate over rows\n    for i in range(1, rows + 1):\n\n        # Inner loop to print * for each row\n        for j in range(1, i + 1):\n            print(\"* \", end=\"\")\n\n        # Move to the next line after each row\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "1 \n1 2 \n1 2 3 \n1 2 3 4 \n1 2 3 4 5 ",
+      "category": "1",
+      "details": "def main():\n    rows = 5  # Number of rows in the pattern\n\n    # Outer loop to iterate over rows\n    for i in range(1, rows + 1):\n\n        # Inner loop to print numbers from 1 to i for each row\n        for j in range(1, i + 1):\n            print(j, end=\" \")\n\n        # Move to the next line after each row\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "A \nA B \nA B C \nA B C D \nA B C D E ",
+      "category": "1",
+      "details": "def main():\n    rows = 5  # Number of rows in the pattern\n\n    # Outer loop to iterate over rows\n    for i in range(1, rows + 1):\n\n        # Inner loop to print alphabets from 'A' to the current row letter for each row\n        for j in range(ord('A'), ord('A') + i):\n            print(chr(j), end=\" \")\n\n        # Move to the next line after each row\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "       * \n     * * \n    * * * \n  * * * * \n * * * * * ",
+      "category": "1",
+      "details": "def main():\n    rows = 5  # Number of rows in the pattern\n\n    # Outer loop to iterate over rows\n    for i in range(1, rows + 1):\n\n        # Inner loop to print spaces before the stars\n        for space in range(1, rows - i + 1):\n            print(\" \", end=\"\")\n\n        # Inner loop to print stars for each row\n        for j in range(1, i + 1):\n            print(\"* \", end=\"\")\n\n        # Move to the next line after each row\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "       1 \n     1 2 \n   1 2 3 \n 1 2 3 4 \n1 2 3 4 5 ",
+      "category": "1",
+      "details": "def main():\n    rows = 5  # Number of rows in the pattern\n\n    # Outer loop to iterate over rows\n    for i in range(1, rows + 1):\n\n        # Inner loop to print spaces before the numbers\n        for space in range(1, rows - i + 1):\n            print(\" \", end=\"\")\n\n        # Inner loop to print numbers for each row\n        for j in range(1, i + 1):\n            print(j, end=\" \")\n\n        # Move to the next line after each row\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "        A \n      A B \n    A B C \n  A B C D \n A B C D E ",
+      "category": "1",
+      "details": "def main():\n    rows = 5  # Number of rows in the pattern\n\n    # Outer loop to iterate over rows\n    for i in range(1, rows + 1):\n\n        # Inner loop to print spaces before the letters\n        for space in range(1, rows - i + 1):\n            print(\" \", end=\"\")\n\n        # Inner loop to print letters for each row\n        letter = ord('A')\n        for j in range(1, i + 1):\n            print(chr(letter), end=\" \")\n            letter += 1\n\n        # Move to the next line after each row\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "           * \n        * * * \n      * * * * * \n    * * * * * * * \n * * * * * * * * * ",
+      "category": "1",
+      "details": "def main():\n    rows = 5  # Number of rows in the pattern\n\n    # Outer loop to iterate over rows\n    for i in range(1, rows + 1):\n\n        # Inner loop to print spaces before the stars\n        for space in range(1, rows - i + 1):\n            print(\" \", end=\"\")\n\n        # Inner loop to print stars for each row\n        for j in range(1, 2 * i):\n            print(\"*\", end=\"\")\n\n        # Move to the next line after each row\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "           A \n        A B C \n      A B C D E \n    A B C D E F G \n A B C D E F G H I ",
+      "category": "1",
+      "details": "def main():\n    rows = 5  # Number of rows in the pattern\n\n    # Outer loop to iterate over rows\n    for i in range(1, rows + 1):\n\n        # Inner loop to print spaces before the letters\n        for space in range(1, rows - i + 1):\n            print(\"  \", end=\"\")\n\n        # Inner loop to print letters for each row\n        letter = 'A'\n        for j in range(1, 2 * i):\n            print(letter, end=\" \")\n            letter = chr(ord(letter) + 1)\n\n        # Move to the next line after each row\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "* * * * * \n* * * * \n* * * \n* * \n* ",
+      "category": "1",
+      "details": "def main():\n    rows = 5\n\n    # Outer loop to print all rows\n    for i in range(rows):\n\n        # Inner loop to print the * in each row\n        for j in range(rows - i):\n            print(\"* \", end=\"\")\n\n        # Move to the next line after each row\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "1 2 3 4 5 \n1 2 3 4 \n1 2 3 \n1 2 \n1 ",
+      "category": "1",
+      "details": "def main():\n    rows = 5\n\n    # Outer loop to print all rows\n    for i in range(rows):\n\n        # Inner loop to print the numbers in each row\n        for j in range(rows - i):\n            print(j + 1, end=\" \")\n\n        # Move to the next line after each row\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "A B C D E \nA B C D \nA B C \nA B \nA ",
+      "category": "1",
+      "details": "def main():\n    rows = 5\n\n    # Outer loop to print all rows\n    for i in range(rows):\n\n        # Inner loop to print the alphabets in each row\n        for j in range(rows - i):\n            print(chr(ord('A') + j), end=\" \")\n\n        # Move to the next line after each row\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "* * * * * \n * * * * \n  * * * \n   * * \n    * ",
+      "category": "1",
+      "details": "def main():\n    rows = 5\n\n    # Outer loop for printing all rows\n    for i in range(rows, 0, -1):\n\n        # Inner loop for printing white spaces\n        for space in range(1, rows - i + 1):\n            print(\" \", end=\"\")\n\n        # Inner loop for printing star *\n        for j in range(1, i + 1):\n            print(\"* \", end=\"\")\n\n        # Move to the next line after each row\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "1 2 3 4 5 \n 1 2 3 4 \n   1 2 3 \n     1 2 \n       1 ",
+      "category": "1",
+      "details": "def main():\n    rows = 5\n\n    # Outer loop to iterate over rows in reverse order\n    for i in range(rows, 0, -1):\n\n        # Inner loop to print spaces before the numbers\n        for space in range(1, rows - i + 1):\n            print(\" \", end=\"\")\n\n        # Inner loop to print numbers for each row in reverse order\n        for j in range(1, i + 1):\n            print(j, end=\" \")\n\n        # Move to the next line after each row\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "A B C D E \n A B C D \n   A B C \n     A B \n       A ",
+      "category": "1",
+      "details": "def main():\n    rows = 5\n\n    # Outer loop to iterate over rows\n    for i in range(1, rows + 1):\n\n        # Inner loop to print spaces before the letters\n        for space in range(1, i):\n            print(\" \", end=\"\")\n\n        # Inner loop to print letters for each row\n        letter = 'A'\n        for j in range(1, rows - i + 2):\n            print(letter, end=\" \")\n            letter = chr(ord(letter) + 1)\n\n        # Move to the next line after each row\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "* * * * * * * * * \n   * * * * * * * \n      * * * * * \n         * * * \n            * ",
+      "category": "1",
+      "details": "def main():\n    rows = 5\n\n    # first loop for printing all rows\n    for i in range(rows):\n\n        # first inner loop for printing leading white spaces\n        for j in range(2 * i):\n            print(\" \", end=\"\")\n\n        # second inner loop for printing stars *\n        for k in range(2 * (rows - i) - 1):\n            print(\"* \", end=\"\")\n\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "1 2 3 4 5 6 7 8 9 \n   1 2 3 4 5 6 7 \n      1 2 3 4 5 \n         1 2 3 \n            1 ",
+      "category": "1",
+      "details": "def main():\n    rows = 5\n\n    # first loop for printing all rows\n    for i in range(rows):\n\n        # first inner loop for printing leading white spaces\n        for j in range(2 * i):\n            print(\" \", end=\"\")\n\n        # second inner loop for printing numbers\n        for k in range(2 * (rows - i) - 1):\n            print(k + 1, end=\" \")\n\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "A B C D E F G H I \n   A B C D E F G \n     A B C D E \n       A B C \n          A ",
+      "category": "1",
+      "details": "def main():\n    rows = 5\n\n    # first loop for printing all rows\n    for i in range(rows):\n\n        # first inner loop for printing leading white spaces\n        for j in range(2 * i):\n            print(\" \", end=\"\")\n\n        # second inner loop for printing alphabets\n        for k in range(2 * (rows - i) - 1):\n            print(chr(ord('A') + k), end=\" \")\n\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "    * * * * * \n   * * * * * \n  * * * * * \n * * * * * \n* * * * * ",
+      "category": "1",
+      "details": "def main():\n    rows = 5\n\n    # first outer loop to iterate through each row\n    for i in range(rows):\n\n        # first inner loop to print white spaces\n        for j in range(rows - i - 1):\n            print(\" \", end=\"\")\n\n        # second inner loop to print * star in each row\n        for k in range(rows):\n            print(\"* \", end=\"\")\n\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "    1 2 3 4 5 \n   1 2 3 4 5 \n  1 2 3 4 5 \n 1 2 3 4 5 \n1 2 3 4 5 ",
+      "category": "1",
+      "details": "def main():\n    rows = 5\n\n    # first outer loop to iterate through each row\n    for i in range(rows):\n\n        # first inner loop to print white spaces\n        for j in range(rows - i - 1):\n            print(\" \", end=\"\")\n\n        # second inner loop to print number in each row\n        for k in range(rows):\n            print(k + 1, end=\" \")\n\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "    A B C D E \n   A B C D E \n  A B C D E \n A B C D E \nA B C D E ",
+      "category": "1",
+      "details": "def main():\n    rows = 5\n\n    # first outer loop to iterate through each row\n    for i in range(rows):\n\n        # first inner loop to print white spaces\n        for j in range(rows - i - 1):\n            print(\" \", end=\"\")\n\n        # second inner loop to print alphabet in each row\n        for k in range(rows):\n            print(chr(k + 65), end=\" \")\n\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "            * \n         * * * \n       * * * * * \n     * * * * * * * \n  * * * * * * * * * \n     * * * * * * * \n       * * * * * \n         * * * \n           * ",
+      "category": "1",
+      "details": "def main():\n    n = 5\n\n    # first outer loop to iterate through each row\n    for i in range(2 * n - 1):\n\n        # assigning values to the comparator according to the row number\n        if i < n:\n            comp = 2 * (n - i) - 1\n        else:\n            comp = 2 * (i - n + 1) + 1\n\n        # first inner loop to print leading whitespaces\n        for j in range(comp):\n            print(\" \", end=\"\")\n\n        # second inner loop to print asterisks *\n        for k in range(2 * n - comp):\n            print(\"* \", end=\"\")\n\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "            1 \n         1 2 3 \n       1 2 3 4 5 \n    1 2 3 4 5 6 7 \n  1 2 3 4 5 6 7 8 9 \n     1 2 3 4 5 6 7 \n      1 2 3 4 5 \n         1 2 3 \n           1 ",
+      "category": "1",
+      "details": "def main():\n    n = 5\n\n    # first outer loop to iterate through each row\n    for i in range(2 * n - 1):\n\n        # assigning values to the comparator according to the row number\n        if i < n:\n            comp = 2 * (n - i) - 1\n        else:\n            comp = 2 * (i - n + 1) + 1\n\n        # first inner loop to print leading whitespaces\n        for j in range(comp):\n            print(\" \", end=\"\")\n\n        # second inner loop to print numbers\n        for k in range(2 * n - comp):\n            print(k + 1, end=\" \")\n\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "          A \n        A B C \n      A B C D E \n    A B C D E F G \n A B C D E F G H I \n    A B C D E F G \n      A B C D E \n        A B C \n          A ",
+      "category": "1",
+      "details": "def main():\n    n = 5\n\n    # first outer loop to iterate through each row\n    for i in range(2 * n - 1):\n\n        # assigning values to the comparator according to the row number\n        if i < n:\n            comp = 2 * (n - i) - 1\n        else:\n            comp = 2 * (i - n + 1) + 1\n\n        # first inner loop to print leading whitespaces\n        for j in range(comp):\n            print(\" \", end=\"\")\n\n        # second inner loop to print alphabets\n        for k in range(2 * n - comp):\n            print(chr(ord('A') + k), end=\" \")\n\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": " * * * * * * * * * \n   * * * * * * * \n     * * * * * \n       * * * \n          * \n       * * * \n     * * * * * \n   * * * * * * * \n * * * * * * * * * ",
+      "category": "1",
+      "details": "def main():\n    rows = 5\n\n    # First outer loop to iterate each row\n    for i in range(2 * rows - 1):\n\n        # Assigning comparator\n        if i < rows:\n            comp = 2 * i + 1\n        else:\n            comp = 2 * (2 * rows - i) - 3\n\n        # First inner loop to print leading spaces\n        for j in range(comp):\n            print(\" \", end=\"\")\n\n        # Second inner loop to print star *\n        for k in range(2 * rows - comp):\n            print(\"* \", end=\"\")\n\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": " 1 2 3 4 5 6 7 8 9 \n   1 2 3 4 5 6 7 \n     1 2 3 4 5 \n       1 2 3 \n          1 \n       1 2 3 \n     1 2 3 4 5 \n   1 2 3 4 5 6 7 \n 1 2 3 4 5 6 7 8 9 ",
+      "category": "1",
+      "details": "def main():\n    rows = 5\n\n    # First outer loop to iterate each row\n    for i in range(2 * rows - 1):\n\n        # Assigning comparator\n        if i < rows:\n            comp = 2 * i + 1\n        else:\n            comp = 2 * (2 * rows - i) - 3\n\n        # First inner loop to print leading spaces\n        for j in range(comp):\n            print(\" \", end=\"\")\n\n        # Second inner loop to print number\n        for k in range(2 * rows - comp):\n            print(k + 1, end=\" \")\n\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": " A B C D E F G H I \n   A B C D E F G \n     A B C D E \n       A B C \n           A \n       A B C \n     A B C D E \n   A B C D E F G \n A B C D E F G H I ",
+      "category": "1",
+      "details": "def main():\n    rows = 5\n\n    # First outer loop to iterate each row\n    for i in range(2 * rows - 1):\n\n        # Assigning comparator\n        if i < rows:\n            comp = 2 * i + 1\n        else:\n            comp = 2 * (2 * rows - i) - 3\n\n        # First inner loop to print leading spaces\n        for j in range(comp):\n            print(\" \", end=\"\")\n\n        # Second inner loop to print alphabets\n        for k in range(2 * rows - comp):\n            print(chr(ord('A') + k), end=\" \")\n\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "* * * * * \n*          * \n*          * \n*          * \n* * * * * ",
+      "category": "1",
+      "details": "def main():\n    rows = 5\n\n    # Outer loop to iterate through each row\n    for i in range(rows):\n\n        # Inner loop to print * star in each row\n        for j in range(rows):\n            # Statement to check boundary condition\n            if i > 0 and i < rows - 1 and j > 0 and j < rows - 1:\n                print(\"  \", end=\"\")\n            else:\n                print(\"* \", end=\"\")\n\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "1 2 3 4 5 \n1           5 \n1           5 \n1           5 \n1 2 3 4 5 ",
+      "category": "1",
+      "details": "def main():\n    rows = 5\n\n    # Outer loop to iterate through each row\n    for i in range(rows):\n\n        # Inner loop to print number in each row\n        for j in range(rows):\n            # Statement to check boundary condition\n            if i > 0 and i < rows - 1 and j > 0 and j < rows - 1:\n                print(\"  \", end=\"\")\n            else:\n                print(j + 1, end=\" \")\n\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "A B C D E \nA            E \nA            E \nA            E \nA B C D E ",
+      "category": "1",
+      "details": "def main():\n    rows = 5\n\n    # Outer loop to iterate through each row\n    for i in range(rows):\n\n        # Inner loop to print alphabet in each row\n        for j in range(rows):\n            # Statement to check boundary condition\n            if i > 0 and i < rows - 1 and j > 0 and j < rows - 1:\n                print(\"  \", end=\"\")\n            else:\n                print(chr(ord('A') + j), end=\" \")\n\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "          * \n       *     * \n     *          * \n   *                * \n * * * * * * * * * ",
+      "category": "1",
+      "details": "def main():\n    rows = 5\n\n    # First outer loop to iterate through each row\n    for i in range(rows):\n\n        # First inner loop to print leading whitespaces\n        for j in range(2 * (rows - i) - 1):\n            print(\" \", end=\"\")\n\n        # Second inner loop to print stars * and inner whitespaces\n        for k in range(2 * i + 1):\n            if k == 0 or k == 2 * i or i == rows - 1:\n                print(\"* \", end=\"\")\n            else:\n                print(\"  \", end=\"\")\n\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "          1 \n       1       3 \n     1             5 \n   1                    7 \n 1 2 3 4 5 6 7 8 9 ",
+      "category": "1",
+      "details": "def main():\n    rows = 5\n\n    # First outer loop to iterate through each row\n    for i in range(rows):\n\n        # First inner loop to print leading whitespaces\n        for j in range(2 * (rows - i) - 1):\n            print(\" \", end=\"\")\n\n        # Second inner loop to print numbers and inner whitespaces\n        for k in range(2 * i + 1):\n            if k == 0 or k == 2 * i or i == rows - 1:\n                print(k + 1, end=\" \")\n            else:\n                print(\"  \", end=\"\")\n\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "             A \n         A      C \n      A              E \n    A                    G \n A B C D E F G H I ",
+      "category": "1",
+      "details": "def main():\n    rows = 5\n\n    # First outer loop to iterate through each row\n    for i in range(rows):\n\n        # First inner loop to print leading whitespaces\n        for j in range(2 * (rows - i) - 1):\n            print(\" \", end=\"\")\n\n        # Second inner loop to print alphabets and inner whitespaces\n        for k in range(2 * i + 1):\n            if k == 0 or k == 2 * i or i == rows - 1:\n                print(chr(ord('A') + k), end=\" \")\n            else:\n                print(\"  \", end=\"\")\n\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": " * * * * * * * * * \n   *                 * \n     *            * \n        *      * \n            * ",
+      "category": "1",
+      "details": "def main():\n    rows = 5\n\n    # First loop iterating through each row\n    for i in range(rows):\n\n        # First inner loop to print leading white space\n        for j in range(2 * i + 1):\n            print(\" \", end=\"\")\n\n        # Second inner loop to print star* and hollow white space\n        for k in range(2 * (rows - i) - 1):\n            if k == 0 or k == 2 * (rows - i) - 2 or i == 0:\n                print(\"* \", end=\"\")\n            else:\n                print(\"  \", end=\"\")\n\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": " 1 2 3 4 5 6 7 8 9 \n   1                  7 \n     1             5 \n       1       3 \n            1 ",
+      "category": "1",
+      "details": "def main():\n    rows = 5\n\n    # First loop iterating through each row\n    for i in range(rows):\n\n        # First inner loop to print leading white space\n        for j in range(2 * i + 1):\n            print(\" \", end=\"\")\n\n        # Second inner loop to print number and hollow white space\n        for k in range(2 * (rows - i) - 1):\n            if k == 0 or k == 2 * (rows - i) - 2 or i == 0:\n                print(k + 1, end=\" \")\n            else:\n                print(\"  \", end=\"\")\n\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": " A B C D E F G H I \n   A                     G \n     A               E \n       A        C \n            A ",
+      "category": "1",
+      "details": "def main():\n    rows = 5\n\n    # First loop iterating through each row\n    for i in range(rows):\n\n        # First inner loop to print leading white space\n        for j in range(2 * i + 1):\n            print(\" \", end=\"\")\n\n        # Second inner loop to print alphabets and hollow white space\n        for k in range(2 * (rows - i) - 1):\n            if k == 0 or k == 2 * (rows - i) - 2 or i == 0:\n                print(chr(k + ord('A')), end=\" \")\n            else:\n                print(\"  \", end=\"\")\n\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "         * \n       *   * \n     *       * \n   *           * \n *               * \n   *           * \n     *       * \n       *   * \n         * ",
+      "category": "1",
+      "details": "def main():\n    rows = 5\n\n    # First outer loop to iterate through each row\n    for i in range(2 * rows - 1):\n\n        # First inner loop to print leading whitespaces\n        for j in range(abs(rows - 1 - i)):\n            print(\"  \", end=\"\")\n\n        # Second inner loop to print stars * and inner whitespaces\n        for k in range(2 * (rows - abs(rows - 1 - i)) - 1):\n            if k == 0 or k == 2 * (rows - abs(rows - 1 - i)) - 2:\n                print(\"* \", end=\"\")\n            else:\n                print(\"  \", end=\"\")\n\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "         1 \n       1   3 \n     1       5 \n   1           7 \n 1               9 \n   1           7 \n     1       5 \n       1   3 \n         1 ",
+      "category": "1",
+      "details": "def main():\n    rows = 5\n\n    # First outer loop to iterate through each row\n    for i in range(2 * rows - 1):\n\n        # First inner loop to print leading whitespaces\n        for j in range(abs(rows - 1 - i)):\n            print(\"  \", end=\"\")\n\n        # Second inner loop to print numbers and inner whitespaces\n        num = 1\n        for k in range(2 * (rows - abs(rows - 1 - i)) - 1):\n            if k == 0 or k == 2 * (rows - abs(rows - 1 - i)) - 2:\n                print(num, end=\" \")\n            else:\n                print(\"  \", end=\"\")\n            num += 2\n\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "         A \n       A   C \n     A       E \n   A           G \n A               I \n   A           G \n     A       E \n       A   C \n         A ",
+      "category": "1",
+      "details": "def main():\n    rows = 5\n    start_char = 'A'\n\n    # First outer loop to iterate through each row\n    for i in range(2 * rows - 1):\n\n        # First inner loop to print leading whitespaces\n        for j in range(abs(rows - 1 - i)):\n            print(\"  \", end=\"\")\n\n        # Second inner loop to print alphabets and inner whitespaces\n        for k in range(2 * (rows - abs(rows - 1 - i)) - 1):\n            if k == 0 or k == 2 * (rows - abs(rows - 1 - i)) - 2:\n                print(start_char, end=\" \")\n            else:\n                print(\"  \", end=\"\")\n            start_char = chr(ord(start_char) + 2)\n\n        print()\n        start_char = 'A'\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": " * * * * * * * * * \n   *                 * \n     *            * \n       *       * \n            * \n       *        * \n     *            * \n   *                 * \n * * * * * * * * * ",
+      "category": "1",
+      "details": "def main():\n    n = 5\n\n    # First outer loop to iterate through each row\n    for i in range(2 * n - 1):\n\n        # Assigning comparator\n        if i < n:\n            comp = 2 * i + 1\n        else:\n            comp = 2 * (2 * n - i) - 3\n\n        # First inner loop to print leading whitespaces\n        for j in range(comp):\n            print(\" \", end=\"\")\n\n        # Second inner loop to print star * and inner whitespaces\n        for k in range(2 * n - comp):\n            if k == 0 or k == 2 * n - comp - 1 or i == 0 or i == 2 * n - 2:\n                print(\"* \", end=\"\")\n            else:\n                print(\"  \", end=\"\")\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": " 1 2 3 4 5 6 7 8 9 \n   1                   7 \n     1             5 \n       1         3 \n             1 \n       1         3 \n     1             5 \n   1                  7 \n 1 2 3 4 5 6 7 8 9 ",
+      "category": "1",
+      "details": "def main():\n    n = 5\n\n    # First outer loop to iterate through each row\n    for i in range(2 * n - 1):\n\n        # Assigning comparator\n        if i < n:\n            comp = 2 * i + 1\n        else:\n            comp = 2 * (2 * n - i) - 3\n\n        # First inner loop to print leading whitespaces\n        for j in range(comp):\n            print(\" \", end=\"\")\n\n        # Second inner loop to print numbers and inner whitespaces\n        for k in range(2 * n - comp):\n            if k == 0 or k == 2 * n - comp - 1 or i == 0 or i == 2 * n - 2:\n                print(k + 1, end=\" \")\n            else:\n                print(\"  \", end=\"\")\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": " A B C D E F G H I \n   A                   G \n     A               E \n       A           C \n              A \n        A          C \n     A               E \n   A                   G \n A B C D E F G H I ",
+      "category": "1",
+      "details": "def main():\n    n = 5\n\n    # First outer loop to iterate through each row\n    for i in range(2 * n - 1):\n\n        # Assigning comparator\n        if i < n:\n            comp = 2 * i + 1\n        else:\n            comp = 2 * (2 * n - i) - 3\n\n        # First inner loop to print leading whitespaces\n        for j in range(comp):\n            print(\" \", end=\"\")\n\n        # Second inner loop to print alphabets and inner whitespaces\n        for k in range(2 * n - comp):\n            if k == 0 or k == 2 * n - comp - 1 or i == 0 or i == 2 * n - 2:\n                print(chr(k + 65), end=\" \")\n            else:\n                print(\"  \", end=\"\")\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "1 \n2 3 \n4 5 6 \n7 8 9 10 ",
+      "category": "1",
+      "details": "def main():\n    rows = 4\n    n = 1\n\n    # Outer loop to print all rows\n    for i in range(rows):\n\n        # Inner loop to print numbers in each row\n        for j in range(i + 1):\n            print(n, end=\" \")\n            n += 1\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "A \nB C \nD E F \nG H I J ",
+      "category": "1",
+      "details": "def main():\n    rows = 4\n    n = ord('A')\n\n    # Outer loop to print all rows\n    for i in range(rows):\n\n        # Inner loop to print alphabets in each row\n        for j in range(i + 1):\n            print(chr(n), end=\" \")\n            n += 1\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "    1 \n   1 1 \n  1 2 1 \n 1 3 3 1 \n1 4 6 4 1 ",
+      "category": "1",
+      "details": "def main():\n    rows = 5\n\n    # Outer loop for rows\n    for i in range(1, rows + 1):\n\n        # Inner loop 1 for leading white spaces\n        for j in range(rows - i):\n            print(\" \", end=\"\")\n\n        C = 1  # Coefficient\n\n        # Inner loop 2 for printing numbers\n        for k in range(1, i + 1):\n            print(C, end=\" \")\n            C = C * (i - k) // k\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+
+
+
+
+
+
+
+    {
+      "title": "* * * *\n* * * *\n* * * *\n* * * *",
+      "category": "2",
+      "details": "def main():\n    rows = 4  # Number of rows in the pattern\n\n    # Loop for each row\n    for i in range(rows):\n        # Loop for printing asterisks in each row\n        for j in range(4):\n            print(\"*\", end=\"\")\n        print()  # Move to the next line after each row\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "* * * *\n*       *\n*       *\n* * * *",
+      "category": "2",
+      "details": "def main():\n    rows = 4  # Number of rows in the pattern\n\n    # Loop for each row\n    for i in range(rows):\n        # Loop for each column in each row\n        for j in range(4):\n            # Check if it's the first or last row, or the first or last column\n            # If so, print an asterisk, otherwise print a space\n            if i == 0 or i == rows - 1 or j == 0 or j == 3:\n                print(\"*\", end=\"\")\n            else:\n                print(\" \", end=\"\")\n        print()  # Move to the next line after each row\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "* * * *\n\t* * * *\n\t\t* * * *\n\t\t\t* * * *",
+      "category": "2",
+      "details": "def main():\n    rows = 4  # Number of rows in the pattern\n\n    # Loop for each row\n    for i in range(rows):\n        # Loop for printing spaces before the asterisks\n        for j in range(i):\n            print(\" \", end=\"\")\n        # Loop for printing the asterisks in each row\n        for j in range(4):\n            print(\"*\", end=\"\")\n        print()  # Move to the next line after each row\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "* * * * * *\n* * * * * *\n* * * * * *\n* * * * * *",
+      "category": "2",
+      "details": "def main():\n    rows = 4  # Number of rows in the pattern\n    cols = 6  # Number of columns in the pattern\n\n    # Loop for each row\n    for i in range(rows):\n        # Loop for printing asterisks in each row\n        for j in range(cols):\n            print(\"*\", end=\"\")\n        print()  # Move to the next line after each row\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "* * * * * *\n*             *\n*             *\n* * * * * *",
+      "category": "2",
+      "details": "def main():\n    rows = 4  # Number of rows in the pattern\n    cols = 6  # Number of columns in the pattern\n\n    # Loop for each row\n    for i in range(rows):\n        # Loop for each column in each row\n        for j in range(cols):\n            # Check if it's the first or last row, or the first or last column\n            # If so, print an asterisk, otherwise print a space\n            if i == 0 or i == rows - 1 or j == 0 or j == cols - 1:\n                print(\"*\", end=\"\")\n            else:\n                print(\" \", end=\"\")\n        print()  # Move to the next line after each row\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "* * * * * *\n\t* * * * * *\n\t\t* * * * * *\n\t\t\t* * * * * *",
+      "category": "2",
+      "details": "def main():\n    rows = 4  # Number of rows in the pattern\n    cols = 6  # Number of columns in the pattern\n\n    # Loop for each row\n    for i in range(rows):\n        # Loop for printing spaces before the asterisks\n        for j in range(i):\n            print(\" \", end=\"\")\n        # Loop for printing the asterisks in each row\n        for j in range(cols):\n            print(\"*\", end=\"\")\n        print()  # Move to the next line after each row\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "    * * * *\n\t\t* * * *\n\t* * * *\n* * * *\n",
+      "category": "2",
+      "details": "def main():\n    rows = 4  # Number of rows in the pattern\n    cols = 4  # Number of columns in the pattern\n\n    # Loop for each row\n    for i in range(rows):\n        # Loop for printing spaces before the asterisks\n        for j in range(rows - i - 1):\n            print(\" \", end=\"\")\n        # Loop for printing the asterisks in each row\n        for j in range(cols):\n            print(\"*\", end=\"\")\n        print()  # Move to the next line after each row\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "*\n* *\n* * *\n* * * *\n",
+      "category": "2",
+      "details": "def main():\n    rows = 4\n\n    # Loop for each row\n    for i in range(1, rows + 1):\n        # Loop for printing asterisks in each row\n        for j in range(1, i + 1):\n            print(\"*\", end=\"\")\n        print()  # Move to the next line after each row\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "         * \n       * * \n     * * * \n   * * * * \n * * * * * ",
+      "category": "2",
+      "details": "def main():\n    rows = 5\n\n    # Loop for each row\n    for i in range(rows):\n        # Loop for printing leading whitespaces\n        for j in range(2 * (rows - i) - 1):\n            print(\" \", end=\"\")\n\n        # Loop for printing * character\n        for k in range(i + 1):\n            print(\"* \", end=\"\")\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "\t\t\t*\n\t\t* * *\n\t* * * * *\n* * * * * * *\n",
+      "category": "2",
+      "details": "def main():\n    rows = 4\n\n    # Loop for each row\n    for i in range(1, rows + 1):\n        # Loop for printing spaces before the asterisks\n        for space in range(1, rows - i + 1):\n            print(\" \", end=\"\")\n        \n        # Loop for printing asterisks in each row\n        for j in range(1, 2 * i):\n            print(\"*\", end=\"\")\n        print()  # Move to the next line after each row\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "         *\n    *       *\n *            *\n* * * * * * *\n",
+      "category": "2",
+      "details": "def main():\n    rows = 4\n\n    # Upper part of the pyramid\n    for i in range(1, rows + 1):\n        # Print spaces\n        for space in range(1, rows - i + 1):\n            print(\" \", end=\"\")\n        \n        # Print first star\n        print(\"*\", end=\"\")\n        \n        # Print spaces inside the pyramid\n        for j in range(1, 2 * i - 3 + 1):\n            print(\" \", end=\"\")\n        \n        # Print last star (for rows greater than 1)\n        if i > 1:\n            print(\"*\", end=\"\")\n        \n        print()\n\n    # Lower part of the pyramid (base)\n    for i in range(1, 2 * rows):\n        print(\"*\", end=\"\")\n\n    print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "* * * * * * *\n * * * * *\n  * * *\n   *\n",
+      "category": "2",
+      "details": "def main():\n    rows = 4\n\n    # Upper part of the inverted pyramid\n    for i in range(rows, 0, -1):\n        # Print spaces\n        for space in range(1, rows - i + 1):\n            print(\" \", end=\"\")\n        \n        # Print stars\n        for j in range(1, 2 * i):\n            print(\"*\", end=\"\")\n        \n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "*     *\n *   *\n  * *\n   *",
+      "category": "2",
+      "details": "def main():\n    rows = 4\n\n    # Upper part of the inverted hollow pyramid\n    for i in range(1, rows + 1):\n        # Print spaces\n        for space in range(1, i):\n            print(\" \", end=\"\")\n        \n        # Print first star\n        print(\"*\", end=\"\")\n        \n        # Print spaces inside the pyramid\n        for j in range(1, 2 * (rows - i)):\n            print(\" \", end=\"\")\n        \n        # Print last star (for rows greater than 1)\n        if i != rows:\n            print(\"*\", end=\"\")\n        \n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "*\n* *\n* * *\n* * * *\n* * *\n* *\n*\n",
+      "category": "2",
+      "details": "def main():\n    rows = 4\n\n    # Upper part of the half diamond\n    for i in range(1, rows + 1):\n        for j in range(1, i + 1):\n            print(\"*\", end=\"\")\n        print()\n\n    # Lower part of the half diamond\n    for i in range(rows - 1, 0, -1):\n        for j in range(1, i + 1):\n            print(\"*\", end=\"\")\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "* * * *\n * * *\n  * *\n   *\n  * *\n * * *\n* * * *",
+      "category": "2",
+      "details": "def print_pattern(rows):\n    # Upper part of the pattern\n    for i in range(rows, 0, -1):  # Loop to iterate from rows to 1 (upper part)\n        print(\" \" * (rows - i), end=\"\")  # Print leading spaces\n        print(\"* \" * i)  # Print asterisks and spaces\n\n    # Lower part of the pattern\n    for i in range(2, rows + 1):  # Loop to iterate from 2 to rows (lower part)\n        print(\" \" * (rows - i), end=\"\")  # Print leading spaces\n        print(\"* \" * i)  # Print asterisks and spaces\n\n# Call the function with rows=4 to print the pattern\nrows = 4\nprint_pattern(rows)\n"
+    },
+    {
+      "title": "       *\n     **\n   ***\n ****\n   ***\n     **\n       *",
+      "category": "2",
+      "details": "def print_inverted_half_diamond(rows):\n    # Upper part of the inverted half diamond\n    for i in range(1, rows + 1):\n        print(\" \" * (rows - i), end=\"\")\n        print(\"*\" * i)\n\n    # Lower part of the inverted half diamond\n    for i in range(rows - 1, 0, -1):\n        print(\" \" * (rows - i), end=\"\")\n        print(\"*\" * i)\n\n# Call the function with rows=4 to print the inverted half diamond\nrows = 4\nprint_inverted_half_diamond(rows)\n"
+    },
+    {
+      "title": "\t\t\t\t*\n\t\t* * *\n\t* * * * *\n* * * * * * *\n\t* * * * *\n\t\t* * *\n\t\t\t*\n",
+      "category": "2",
+      "details": "def print_diamond(rows):\n    # Upper part of the diamond\n    for i in range(1, rows + 1):\n        print(\" \" * (rows - i), end=\"\")\n        print(\"*\" * (2 * i - 1))\n\n    # Lower part of the diamond\n    for i in range(rows - 1, 0, -1):\n        print(\" \" * (rows - i), end=\"\")\n        print(\"*\" * (2 * i - 1))\n\n# Call the function with rows=4 to print the diamond\nrows = 4\nprint_diamond(rows)\n"
+    },
+    {
+      "title": "* * * * *\n* * * *\n* * *\n* *\n*\n",
+      "category": "2",
+      "details": "def print_inverted_half_pyramid(rows):\n    for i in range(rows, 0, -1):\n        print(\"*\" * i)\n\n# Call the function with rows=5 to print the inverted half pyramid\nrows = 5\nprint_inverted_half_pyramid(rows)\n"
+    },
+    {
+      "title": "* * * * * * * * *\n*   *             *  *\n*    *          *    *\n*      *      *      *\n*         *           *\n*       *     *      *\n*    *          *    *\n*  *              *  *\n* * * * * * * * *",
+      "category": "2",
+      "details": "def print_pattern(n):\n    for i in range(1, n+1):\n        for j in range(1, n+1):\n            if i == 1 or i == n or j == 1 or j == n - i + 1 or i == j or j == n:\n                print(\"*\", end=\"\")\n            else:\n                print(\" \", end=\"\")\n        print()\n\n# Call the function with n=9 to print the pattern\nn = 9\nprint_pattern(n)\n"
+    },
+    {
+      "title": "*\n*  *\n*     *\n*        *\n*           *\n*              *\n* * * * * * *",
+      "category": "2",
+      "details": "def print_pattern(n):\n    # Upper part of the pattern\n    for i in range(1, n+1):\n        for j in range(1, i+1):\n            if j == 1 or j == i:\n                print(\"* \", end=\"\")\n            else:\n                print(\"  \", end=\"\")\n        print()\n\n    # Lower part of the pattern\n    print(\"* \", end=\"\")\n    for i in range(1, n):\n        print(\"* \", end=\"\")\n    print()\n\n# Call the function with n=7 to print the pattern\nn = 7\nprint_pattern(n)\n"
+    },
+    {
+      "title": "                *\n           *    *\n        *       *\n      *         *\n    *           *\n  *             *\n* * * * * * *",
+      "category": "2",
+      "details": "def print_pattern(n):\n    m = 1\n\n    # Upper part of the pattern\n    for i in range(n, 0, -1):\n        for j in range(1, i):\n            print(\" \", end=\"\")\n        for k in range(1, m+1):\n            if k == 1 or k == m or m == n:\n                print(\"*\", end=\"\")\n            else:\n                print(\" \", end=\"\")\n        print()\n        m += 1\n\n# Call the function with n=7 to print the pattern\nn = 7\nprint_pattern(n)\n"
+    },
+    {
+      "title": "* * * * * * *\n*             *\n*           *\n*         *\n*     *\n*   *\n*",
+      "category": "2",
+      "details": "def print_pattern(n):\n    # Upper part of the pattern\n    for i in range(n, 0, -1):\n        for j in range(1, i + 1):\n            if j == 1 or j == i or i == n:\n                print(\"*\", end=\"\")\n            else:\n                print(\" \", end=\"\")\n        print()\n\n# Call the function with n=7 to print the pattern\nn = 7\nprint_pattern(n)\n"
+    },
+    {
+      "title": "* * * * * * *\n *              *\n   *            *\n     *          *\n       *        *\n          *     *\n                *",
+      "category": "2",
+      "details": "def print_pattern(n):\n    m = n\n\n    for i in range(1, n + 1):\n        for j in range(1, i):\n            print(\" \", end=\"\")\n        for k in range(1, m + 1):\n            if i == 1 or k == 1 or k == m:\n                print(\"*\", end=\"\")\n            else:\n                print(\" \", end=\"\")\n        m -= 1\n        print()\n\n# Call the function with n=7 to print the pattern\nn = 7\nprint_pattern(n)\n"
+    },
+    {
+      "title": "     *****\n    ****\n   ***\n  **\n*\n  **\n   ***\n    ****\n     *****",
+      "category": "2",
+      "details": "def print_pattern(n):\n    for i in range(1, n+1):\n        for j in range(1, n-i+1):\n            print(\" \", end=\"\")\n        for k in range(0, n-i+1):\n            print(\"*\", end=\"\")\n        print()\n\n    for i in range(1, n):\n        for j in range(1, i+1):\n            print(\" \", end=\"\")\n        for k in range(1, i+2):\n            print(\"*\", end=\"\")\n        print()\n\n# Call the function with n=5 to print the pattern\nn = 5\nprint_pattern(n)\n"
+    },
+    {
+      "title": "      +\n      +\n      +\n+++++++\n      +\n      +\n      +",
+      "category": "2",
+      "details": "def main():\n    n = 7\n    for i in range(1, n + 1):\n        if i == (n // 2) + 1:\n            print(\"+\" * n)\n        else:\n            print(\" \" * (n // 2) + \"+\")\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+
+
+    {
+      "title": "*        *\n *      * \n  *    *  \n   *  *   \n     *    \n   *  *   \n  *    *  \n *      * \n*        *",
+      "category": "2",
+      "details": "def main():\n    n = 5\n    m = 2 * n - 1\n    for i in range(1, m + 1):\n        for j in range(1, m + 1):\n            if i == j or j == (m - i + 1):\n                print(\"*\", end=\"\")\n            else:\n                print(\" \", end=\"\")\n        print()\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "* \n* * \n* * * \n* * * * \n* * * * * ",
+      "category": "2",
+      "details": "def main():\n    rows = 5  # Number of rows in the pattern\n\n    # Outer loop to iterate over rows\n    for i in range(1, rows + 1):\n\n        # Inner loop to print * for each row\n        for j in range(1, i + 1):\n            print(\"* \", end=\"\")\n\n        # Move to the next line after each row\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "       * \n     * * \n    * * * \n  * * * * \n * * * * * ",
+      "category": "2",
+      "details": "def main():\n    rows = 5  # Number of rows in the pattern\n\n    # Outer loop to iterate over rows\n    for i in range(1, rows + 1):\n\n        # Inner loop to print spaces before the stars\n        for space in range(1, rows - i + 1):\n            print(\" \", end=\"\")\n\n        # Inner loop to print stars for each row\n        for j in range(1, i + 1):\n            print(\"* \", end=\"\")\n\n        # Move to the next line after each row\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "* * * * * \n* * * * \n* * * \n* * \n* ",
+      "category": "2",
+      "details": "def main():\n    rows = 5\n\n    # Outer loop to print all rows\n    for i in range(rows):\n\n        # Inner loop to print the * in each row\n        for j in range(rows - i):\n            print(\"* \", end=\"\")\n\n        # Move to the next line after each row\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "* * * * * \n * * * * \n  * * * \n   * * \n    * ",
+      "category": "2",
+      "details": "def main():\n    rows = 5\n\n    # Outer loop for printing all rows\n    for i in range(rows, 0, -1):\n\n        # Inner loop for printing white spaces\n        for space in range(1, rows - i + 1):\n            print(\" \", end=\"\")\n\n        # Inner loop for printing star *\n        for j in range(1, i + 1):\n            print(\"* \", end=\"\")\n\n        # Move to the next line after each row\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "* * * * * * * * * \n   * * * * * * * \n      * * * * * \n         * * * \n            * ",
+      "category": "2",
+      "details": "def main():\n    rows = 5\n\n    # first loop for printing all rows\n    for i in range(rows):\n\n        # first inner loop for printing leading white spaces\n        for j in range(2 * i):\n            print(\" \", end=\"\")\n\n        # second inner loop for printing stars *\n        for k in range(2 * (rows - i) - 1):\n            print(\"* \", end=\"\")\n\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "    * * * * * \n   * * * * * \n  * * * * * \n * * * * * \n* * * * * ",
+      "category": "2",
+      "details": "def main():\n    rows = 5\n\n    # first outer loop to iterate through each row\n    for i in range(rows):\n\n        # first inner loop to print white spaces\n        for j in range(rows - i - 1):\n            print(\" \", end=\"\")\n\n        # second inner loop to print * star in each row\n        for k in range(rows):\n            print(\"* \", end=\"\")\n\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "            * \n         * * * \n       * * * * * \n     * * * * * * * \n  * * * * * * * * * \n     * * * * * * * \n       * * * * * \n         * * * \n           * ",
+      "category": "2",
+      "details": "def main():\n    n = 5\n\n    # first outer loop to iterate through each row\n    for i in range(2 * n - 1):\n\n        # assigning values to the comparator according to the row number\n        if i < n:\n            comp = 2 * (n - i) - 1\n        else:\n            comp = 2 * (i - n + 1) + 1\n\n        # first inner loop to print leading whitespaces\n        for j in range(comp):\n            print(\" \", end=\"\")\n\n        # second inner loop to print asterisks *\n        for k in range(2 * n - comp):\n            print(\"* \", end=\"\")\n\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": " * * * * * * * * * \n   * * * * * * * \n     * * * * * \n       * * * \n          * \n       * * * \n     * * * * * \n   * * * * * * * \n * * * * * * * * * ",
+      "category": "2",
+      "details": "def main():\n    rows = 5\n\n    # First outer loop to iterate each row\n    for i in range(2 * rows - 1):\n\n        # Assigning comparator\n        if i < rows:\n            comp = 2 * i + 1\n        else:\n            comp = 2 * (2 * rows - i) - 3\n\n        # First inner loop to print leading spaces\n        for j in range(comp):\n            print(\" \", end=\"\")\n\n        # Second inner loop to print star *\n        for k in range(2 * rows - comp):\n            print(\"* \", end=\"\")\n\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "* * * * * \n*          * \n*          * \n*          * \n* * * * * ",
+      "category": "2",
+      "details": "def main():\n    rows = 5\n\n    # Outer loop to iterate through each row\n    for i in range(rows):\n\n        # Inner loop to print * star in each row\n        for j in range(rows):\n            # Statement to check boundary condition\n            if i > 0 and i < rows - 1 and j > 0 and j < rows - 1:\n                print(\"  \", end=\"\")\n            else:\n                print(\"* \", end=\"\")\n\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "          * \n       *     * \n     *          * \n   *                * \n * * * * * * * * * ",
+      "category": "2",
+      "details": "def main():\n    rows = 5\n\n    # First outer loop to iterate through each row\n    for i in range(rows):\n\n        # First inner loop to print leading whitespaces\n        for j in range(2 * (rows - i) - 1):\n            print(\" \", end=\"\")\n\n        # Second inner loop to print stars * and inner whitespaces\n        for k in range(2 * i + 1):\n            if k == 0 or k == 2 * i or i == rows - 1:\n                print(\"* \", end=\"\")\n            else:\n                print(\"  \", end=\"\")\n\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "           * \n        * * * \n      * * * * * \n    * * * * * * * \n * * * * * * * * * ",
+      "category": "2",
+      "details": "def main():\n    rows = 5  # Number of rows in the pattern\n\n    # Outer loop to iterate over rows\n    for i in range(1, rows + 1):\n\n        # Inner loop to print spaces before the stars\n        for space in range(1, rows - i + 1):\n            print(\" \", end=\"\")\n\n        # Inner loop to print stars for each row\n        for j in range(1, 2 * i):\n            print(\"*\", end=\"\")\n\n        # Move to the next line after each row\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": " * * * * * * * * * \n   *                 * \n     *            * \n        *      * \n            * ",
+      "category": "2",
+      "details": "def main():\n    rows = 5\n\n    # First loop iterating through each row\n    for i in range(rows):\n\n        # First inner loop to print leading white space\n        for j in range(2 * i + 1):\n            print(\" \", end=\"\")\n\n        # Second inner loop to print star* and hollow white space\n        for k in range(2 * (rows - i) - 1):\n            if k == 0 or k == 2 * (rows - i) - 2 or i == 0:\n                print(\"* \", end=\"\")\n            else:\n                print(\"  \", end=\"\")\n\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": " * * * * * * * * * \n   *                 * \n     *            * \n       *       * \n            * \n       *        * \n     *            * \n   *                 * \n * * * * * * * * * ",
+      "category": "2",
+      "details": "def main():\n    n = 5\n\n    # First outer loop to iterate through each row\n    for i in range(2 * n - 1):\n\n        # Assigning comparator\n        if i < n:\n            comp = 2 * i + 1\n        else:\n            comp = 2 * (2 * n - i) - 3\n\n        # First inner loop to print leading whitespaces\n        for j in range(comp):\n            print(\" \", end=\"\")\n\n        # Second inner loop to print star * and inner whitespaces\n        for k in range(2 * n - comp):\n            if k == 0 or k == 2 * n - comp - 1 or i == 0 or i == 2 * n - 2:\n                print(\"* \", end=\"\")\n            else:\n                print(\"  \", end=\"\")\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+
+    {
+      "title": "1 \n1 2 \n1 2 3 \n1 2 3 4 \n1 2 3 4 5 ",
+      "category": "3",
+      "details": "def main():\n    rows = 5  # Number of rows in the pattern\n\n    # Outer loop to iterate over rows\n    for i in range(1, rows + 1):\n\n        # Inner loop to print numbers from 1 to i for each row\n        for j in range(1, i + 1):\n            print(j, end=\" \")\n\n        # Move to the next line after each row\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "       1 \n     1 2 \n   1 2 3 \n 1 2 3 4 \n1 2 3 4 5 ",
+      "category": "3",
+      "details": "def main():\n    rows = 5  # Number of rows in the pattern\n\n    # Outer loop to iterate over rows\n    for i in range(1, rows + 1):\n\n        # Inner loop to print spaces before the numbers\n        for space in range(1, rows - i + 1):\n            print(\" \", end=\"\")\n\n        # Inner loop to print numbers for each row\n        for j in range(1, i + 1):\n            print(j, end=\" \")\n\n        # Move to the next line after each row\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "1 2 3 4 5 \n1 2 3 4 \n1 2 3 \n1 2 \n1 ",
+      "category": "3",
+      "details": "def main():\n    rows = 5\n\n    # Outer loop to print all rows\n    for i in range(rows):\n\n        # Inner loop to print the numbers in each row\n        for j in range(rows - i):\n            print(j + 1, end=\" \")\n\n        # Move to the next line after each row\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "1 2 3 4 5 \n 1 2 3 4 \n   1 2 3 \n     1 2 \n       1 ",
+      "category": "3",
+      "details": "def main():\n    rows = 5\n\n    # Outer loop to iterate over rows in reverse order\n    for i in range(rows, 0, -1):\n\n        # Inner loop to print spaces before the numbers\n        for space in range(1, rows - i + 1):\n            print(\" \", end=\"\")\n\n        # Inner loop to print numbers for each row in reverse order\n        for j in range(1, i + 1):\n            print(j, end=\" \")\n\n        # Move to the next line after each row\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "1 2 3 4 5 6 7 8 9 \n   1 2 3 4 5 6 7 \n      1 2 3 4 5 \n         1 2 3 \n            1 ",
+      "category": "3",
+      "details": "def main():\n    rows = 5\n\n    # first loop for printing all rows\n    for i in range(rows):\n\n        # first inner loop for printing leading white spaces\n        for j in range(2 * i):\n            print(\" \", end=\"\")\n\n        # second inner loop for printing numbers\n        for k in range(2 * (rows - i) - 1):\n            print(k + 1, end=\" \")\n\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "    1 2 3 4 5 \n   1 2 3 4 5 \n  1 2 3 4 5 \n 1 2 3 4 5 \n1 2 3 4 5 ",
+      "category": "3",
+      "details": "def main():\n    rows = 5\n\n    # first outer loop to iterate through each row\n    for i in range(rows):\n\n        # first inner loop to print white spaces\n        for j in range(rows - i - 1):\n            print(\" \", end=\"\")\n\n        # second inner loop to print number in each row\n        for k in range(rows):\n            print(k + 1, end=\" \")\n\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "            1 \n         1 2 3 \n       1 2 3 4 5 \n    1 2 3 4 5 6 7 \n  1 2 3 4 5 6 7 8 9 \n     1 2 3 4 5 6 7 \n      1 2 3 4 5 \n         1 2 3 \n           1 ",
+      "category": "3",
+      "details": "def main():\n    n = 5\n\n    # first outer loop to iterate through each row\n    for i in range(2 * n - 1):\n\n        # assigning values to the comparator according to the row number\n        if i < n:\n            comp = 2 * (n - i) - 1\n        else:\n            comp = 2 * (i - n + 1) + 1\n\n        # first inner loop to print leading whitespaces\n        for j in range(comp):\n            print(\" \", end=\"\")\n\n        # second inner loop to print numbers\n        for k in range(2 * n - comp):\n            print(k + 1, end=\" \")\n\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": " 1 2 3 4 5 6 7 8 9 \n   1 2 3 4 5 6 7 \n     1 2 3 4 5 \n       1 2 3 \n          1 \n       1 2 3 \n     1 2 3 4 5 \n   1 2 3 4 5 6 7 \n 1 2 3 4 5 6 7 8 9 ",
+      "category": "3",
+      "details": "def main():\n    rows = 5\n\n    # First outer loop to iterate each row\n    for i in range(2 * rows - 1):\n\n        # Assigning comparator\n        if i < rows:\n            comp = 2 * i + 1\n        else:\n            comp = 2 * (2 * rows - i) - 3\n\n        # First inner loop to print leading spaces\n        for j in range(comp):\n            print(\" \", end=\"\")\n\n        # Second inner loop to print number\n        for k in range(2 * rows - comp):\n            print(k + 1, end=\" \")\n\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "1 2 3 4 5 \n1           5 \n1           5 \n1           5 \n1 2 3 4 5 ",
+      "category": "3",
+      "details": "def main():\n    rows = 5\n\n    # Outer loop to iterate through each row\n    for i in range(rows):\n\n        # Inner loop to print number in each row\n        for j in range(rows):\n            # Statement to check boundary condition\n            if i > 0 and i < rows - 1 and j > 0 and j < rows - 1:\n                print(\"  \", end=\"\")\n            else:\n                print(j + 1, end=\" \")\n\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": " 1 2 3 4 5 6 7 8 9 \n   1                  7 \n     1             5 \n       1       3 \n            1 ",
+      "category": "3",
+      "details": "def main():\n    rows = 5\n\n    # First loop iterating through each row\n    for i in range(rows):\n\n        # First inner loop to print leading white space\n        for j in range(2 * i + 1):\n            print(\" \", end=\"\")\n\n        # Second inner loop to print number and hollow white space\n        for k in range(2 * (rows - i) - 1):\n            if k == 0 or k == 2 * (rows - i) - 2 or i == 0:\n                print(k + 1, end=\" \")\n            else:\n                print(\"  \", end=\"\")\n\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "         1 \n       1   3 \n     1       5 \n   1           7 \n 1               9 \n   1           7 \n     1       5 \n       1   3 \n         1 ",
+      "category": "3",
+      "details": "def main():\n    rows = 5\n\n    # First outer loop to iterate through each row\n    for i in range(2 * rows - 1):\n\n        # First inner loop to print leading whitespaces\n        for j in range(abs(rows - 1 - i)):\n            print(\"  \", end=\"\")\n\n        # Second inner loop to print numbers and inner whitespaces\n        num = 1\n        for k in range(2 * (rows - abs(rows - 1 - i)) - 1):\n            if k == 0 or k == 2 * (rows - abs(rows - 1 - i)) - 2:\n                print(num, end=\" \")\n            else:\n                print(\"  \", end=\"\")\n            num += 2\n\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": " 1 2 3 4 5 6 7 8 9 \n   1                   7 \n     1             5 \n       1         3 \n             1 \n       1         3 \n     1             5 \n   1                  7 \n 1 2 3 4 5 6 7 8 9 ",
+      "category": "3",
+      "details": "def main():\n    n = 5\n\n    # First outer loop to iterate through each row\n    for i in range(2 * n - 1):\n\n        # Assigning comparator\n        if i < n:\n            comp = 2 * i + 1\n        else:\n            comp = 2 * (2 * n - i) - 3\n\n        # First inner loop to print leading whitespaces\n        for j in range(comp):\n            print(\" \", end=\"\")\n\n        # Second inner loop to print numbers and inner whitespaces\n        for k in range(2 * n - comp):\n            if k == 0 or k == 2 * n - comp - 1 or i == 0 or i == 2 * n - 2:\n                print(k + 1, end=\" \")\n            else:\n                print(\"  \", end=\"\")\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "1 \n2 3 \n4 5 6 \n7 8 9 10 ",
+      "category": "3",
+      "details": "def main():\n    rows = 4\n    n = 1\n\n    # Outer loop to print all rows\n    for i in range(rows):\n\n        # Inner loop to print numbers in each row\n        for j in range(i + 1):\n            print(n, end=\" \")\n            n += 1\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "    1 \n   1 1 \n  1 2 1 \n 1 3 3 1 \n1 4 6 4 1 ",
+      "category": "3",
+      "details": "def main():\n    rows = 5\n\n    # Outer loop for rows\n    for i in range(1, rows + 1):\n\n        # Inner loop 1 for leading white spaces\n        for j in range(rows - i):\n            print(\" \", end=\"\")\n\n        C = 1  # Coefficient\n\n        # Inner loop 2 for printing numbers\n        for k in range(1, i + 1):\n            print(C, end=\" \")\n            C = C * (i - k) // k\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "          1 \n       1       3 \n     1             5 \n   1                    7 \n 1 2 3 4 5 6 7 8 9 ",
+      "category": "3",
+      "details": "def main():\n    rows = 5\n\n    # First outer loop to iterate through each row\n    for i in range(rows):\n\n        # First inner loop to print leading whitespaces\n        for j in range(2 * (rows - i) - 1):\n            print(\" \", end=\"\")\n\n        # Second inner loop to print numbers and inner whitespaces\n        for k in range(2 * i + 1):\n            if k == 0 or k == 2 * i or i == rows - 1:\n                print(k + 1, end=\" \")\n            else:\n                print(\"  \", end=\"\")\n\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "1                   1\n12               21\n123          321\n1234      4321\n12 345 54321",
+      "category": "3",
+      "details": "def main():\n    n = 5\n\n    for i in range(1, n + 1):\n        for j in range(1, n + 1):\n            if j <= i:\n                print(j, end=\"\")\n            else:\n                print(\" \", end=\"\")\n\n        for j in range(n, 0, -1):\n            if j <= i:\n                print(j, end=\"\")\n            else:\n                print(\" \", end=\"\")\n\n        print()\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "12345\n1234\n123\n12\n1\n\n1\n12\n123\n1234\n12345",
+      "category": "3",
+      "details": "def main():\n    n = 5\n\n    # Upper half of the pattern\n    for i in range(n, 0, -1):\n        for j in range(1, i + 1):\n            print(j, end=\"\")\n        print()\n\n    # Lower half of the pattern\n    for i in range(1, n + 1):\n        for j in range(1, i + 1):\n            print(j, end=\"\")\n        print()\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "1\n123\n12345\n1234567\n12345\n123\n1",
+      "category": "3",
+      "details": "def main():\n    for i in range(1, 8, 2):\n        for j in range(1, i + 1):\n            print(j, end=\"\")\n        print()\n\n    for i in range(5, 0, -2):\n        for j in range(1, i + 1):\n            print(j, end=\"\")\n        print()\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "1       1\n 2     2 \n  3   3  \n    4   \n  3   3  \n 2     2 \n1        1",
+      "category": "3",
+      "details": "def main():\n    n = 4  # You can change this value to adjust the size of the pattern\n\n    # Upper part of the pattern\n    for i in range(1, n + 1):\n        # Print leading spaces\n        for space in range(1, i):\n            print(\" \", end=\"\")\n        # Print the number and spaces inside the pattern\n        print(i, end=\"\")\n        for space in range(1, 2 * (n - i) - 1 + 1):\n            print(\" \", end=\"\")\n        if i != n:\n            print(i, end=\"\")\n        print()\n\n    # Lower part of the pattern\n    for i in range(n - 1, 0, -1):\n        # Print leading spaces\n        for space in range(1, i):\n            print(\" \", end=\"\")\n        # Print the number and spaces inside the pattern\n        print(i, end=\"\")\n        for space in range(1, 2 * (n - i) - 1 + 1):\n            print(\" \", end=\"\")\n        print(i)\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+
+    {
+      "title": "A \nA B \nA B C \nA B C D \nA B C D E ",
+      "category": "4",
+      "details": "def main():\n    rows = 5  # Number of rows in the pattern\n\n    # Outer loop to iterate over rows\n    for i in range(1, rows + 1):\n\n        # Inner loop to print alphabets from 'A' to the current row letter for each row\n        for j in range(ord('A'), ord('A') + i):\n            print(chr(j), end=\" \")\n\n        # Move to the next line after each row\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "        A \n      A B \n    A B C \n  A B C D \n A B C D E ",
+      "category": "4",
+      "details": "def main():\n    rows = 5  # Number of rows in the pattern\n\n    # Outer loop to iterate over rows\n    for i in range(1, rows + 1):\n\n        # Inner loop to print spaces before the letters\n        for space in range(1, rows - i + 1):\n            print(\" \", end=\"\")\n\n        # Inner loop to print letters for each row\n        letter = ord('A')\n        for j in range(1, i + 1):\n            print(chr(letter), end=\" \")\n            letter += 1\n\n        # Move to the next line after each row\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "           A \n        A B C \n      A B C D E \n    A B C D E F G \n A B C D E F G H I ",
+      "category": "4",
+      "details": "def main():\n    rows = 5  # Number of rows in the pattern\n\n    # Outer loop to iterate over rows\n    for i in range(1, rows + 1):\n\n        # Inner loop to print spaces before the letters\n        for space in range(1, rows - i + 1):\n            print(\"  \", end=\"\")\n\n        # Inner loop to print letters for each row\n        letter = 'A'\n        for j in range(1, 2 * i):\n            print(letter, end=\" \")\n            letter = chr(ord(letter) + 1)\n\n        # Move to the next line after each row\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "A B C D E \nA B C D \nA B C \nA B \nA ",
+      "category": "4",
+      "details": "def main():\n    rows = 5\n\n    # Outer loop to print all rows\n    for i in range(rows):\n\n        # Inner loop to print the alphabets in each row\n        for j in range(rows - i):\n            print(chr(ord('A') + j), end=\" \")\n\n        # Move to the next line after each row\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "A B C D E \n A B C D \n   A B C \n     A B \n       A ",
+      "category": "4",
+      "details": "def main():\n    rows = 5\n\n    # Outer loop to iterate over rows\n    for i in range(1, rows + 1):\n\n        # Inner loop to print spaces before the letters\n        for space in range(1, i):\n            print(\" \", end=\"\")\n\n        # Inner loop to print letters for each row\n        letter = 'A'\n        for j in range(1, rows - i + 2):\n            print(letter, end=\" \")\n            letter = chr(ord(letter) + 1)\n\n        # Move to the next line after each row\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "A B C D E F G H I \n   A B C D E F G \n     A B C D E \n       A B C \n          A ",
+      "category": "4",
+      "details": "def main():\n    rows = 5\n\n    # first loop for printing all rows\n    for i in range(rows):\n\n        # first inner loop for printing leading white spaces\n        for j in range(2 * i):\n            print(\" \", end=\"\")\n\n        # second inner loop for printing alphabets\n        for k in range(2 * (rows - i) - 1):\n            print(chr(ord('A') + k), end=\" \")\n\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "    A B C D E \n   A B C D E \n  A B C D E \n A B C D E \nA B C D E ",
+      "category": "4",
+      "details": "def main():\n    rows = 5\n\n    # first outer loop to iterate through each row\n    for i in range(rows):\n\n        # first inner loop to print white spaces\n        for j in range(rows - i - 1):\n            print(\" \", end=\"\")\n\n        # second inner loop to print alphabet in each row\n        for k in range(rows):\n            print(chr(k + 65), end=\" \")\n\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "          A \n        A B C \n      A B C D E \n    A B C D E F G \n A B C D E F G H I \n    A B C D E F G \n      A B C D E \n        A B C \n          A ",
+      "category": "4",
+      "details": "def main():\n    n = 5\n\n    # first outer loop to iterate through each row\n    for i in range(2 * n - 1):\n\n        # assigning values to the comparator according to the row number\n        if i < n:\n            comp = 2 * (n - i) - 1\n        else:\n            comp = 2 * (i - n + 1) + 1\n\n        # first inner loop to print leading whitespaces\n        for j in range(comp):\n            print(\" \", end=\"\")\n\n        # second inner loop to print alphabets\n        for k in range(2 * n - comp):\n            print(chr(ord('A') + k), end=\" \")\n\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": " A B C D E F G H I \n   A B C D E F G \n     A B C D E \n       A B C \n           A \n       A B C \n     A B C D E \n   A B C D E F G \n A B C D E F G H I ",
+      "category": "4",
+      "details": "def main():\n    rows = 5\n\n    # First outer loop to iterate each row\n    for i in range(2 * rows - 1):\n\n        # Assigning comparator\n        if i < rows:\n            comp = 2 * i + 1\n        else:\n            comp = 2 * (2 * rows - i) - 3\n\n        # First inner loop to print leading spaces\n        for j in range(comp):\n            print(\" \", end=\"\")\n\n        # Second inner loop to print alphabets\n        for k in range(2 * rows - comp):\n            print(chr(ord('A') + k), end=\" \")\n\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "A B C D E \nA            E \nA            E \nA            E \nA B C D E ",
+      "category": "4",
+      "details": "def main():\n    rows = 5\n\n    # Outer loop to iterate through each row\n    for i in range(rows):\n\n        # Inner loop to print alphabet in each row\n        for j in range(rows):\n            # Statement to check boundary condition\n            if i > 0 and i < rows - 1 and j > 0 and j < rows - 1:\n                print(\"  \", end=\"\")\n            else:\n                print(chr(ord('A') + j), end=\" \")\n\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "             A \n         A      C \n      A              E \n    A                    G \n A B C D E F G H I ",
+      "category": "4",
+      "details": "def main():\n    rows = 5\n\n    # First outer loop to iterate through each row\n    for i in range(rows):\n\n        # First inner loop to print leading whitespaces\n        for j in range(2 * (rows - i) - 1):\n            print(\" \", end=\"\")\n\n        # Second inner loop to print alphabets and inner whitespaces\n        for k in range(2 * i + 1):\n            if k == 0 or k == 2 * i or i == rows - 1:\n                print(chr(ord('A') + k), end=\" \")\n            else:\n                print(\"  \", end=\"\")\n\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": " A B C D E F G H I \n   A                     G \n     A               E \n       A        C \n            A ",
+      "category": "4",
+      "details": "def main():\n    rows = 5\n\n    # First loop iterating through each row\n    for i in range(rows):\n\n        # First inner loop to print leading white space\n        for j in range(2 * i + 1):\n            print(\" \", end=\"\")\n\n        # Second inner loop to print alphabets and hollow white space\n        for k in range(2 * (rows - i) - 1):\n            if k == 0 or k == 2 * (rows - i) - 2 or i == 0:\n                print(chr(k + ord('A')), end=\" \")\n            else:\n                print(\"  \", end=\"\")\n\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "         A \n       A   C \n     A       E \n   A           G \n A               I \n   A           G \n     A       E \n       A   C \n         A ",
+      "category": "4",
+      "details": "def main():\n    rows = 5\n    start_char = 'A'\n\n    # First outer loop to iterate through each row\n    for i in range(2 * rows - 1):\n\n        # First inner loop to print leading whitespaces\n        for j in range(abs(rows - 1 - i)):\n            print(\"  \", end=\"\")\n\n        # Second inner loop to print alphabets and inner whitespaces\n        for k in range(2 * (rows - abs(rows - 1 - i)) - 1):\n            if k == 0 or k == 2 * (rows - abs(rows - 1 - i)) - 2:\n                print(start_char, end=\" \")\n            else:\n                print(\"  \", end=\"\")\n            start_char = chr(ord(start_char) + 2)\n\n        print()\n        start_char = 'A'\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": " A B C D E F G H I \n   A                   G \n     A               E \n       A           C \n              A \n        A          C \n     A               E \n   A                   G \n A B C D E F G H I ",
+      "category": "4",
+      "details": "def main():\n    n = 5\n\n    # First outer loop to iterate through each row\n    for i in range(2 * n - 1):\n\n        # Assigning comparator\n        if i < n:\n            comp = 2 * i + 1\n        else:\n            comp = 2 * (2 * n - i) - 3\n\n        # First inner loop to print leading whitespaces\n        for j in range(comp):\n            print(\" \", end=\"\")\n\n        # Second inner loop to print alphabets and inner whitespaces\n        for k in range(2 * n - comp):\n            if k == 0 or k == 2 * n - comp - 1 or i == 0 or i == 2 * n - 2:\n                print(chr(k + 65), end=\" \")\n            else:\n                print(\"  \", end=\"\")\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+    {
+      "title": "A \nB C \nD E F \nG H I J ",
+      "category": "4",
+      "details": "def main():\n    rows = 4\n    n = ord('A')\n\n    # Outer loop to print all rows\n    for i in range(rows):\n\n        # Inner loop to print alphabets in each row\n        for j in range(i + 1):\n            print(chr(n), end=\" \")\n            n += 1\n        print()\n\n\nif __name__ == \"__main__\":\n    main()\n"
+    },
+
+    {
+      "title": "Write a program to print the given number is odd or even",
+      "category": "5",
+      "details": "num = int(input(\"Enter a number: \"))\nif (num % 2) == 0:\n   print(\"{0} is Even\".format(num))\nelse:\n   print(\"{0} is Odd\".format(num))"
+    },
+    {
+      "title": "Write a program to find the given number is positive or negative",
+      "category": "5",
+      "details": "num = float(input(\"Enter a number: \"))\n# Input: 1.2\nif num > 0:\n   print(\"Positive number\")\nelif num == 0:\n   print(\"Zero\")\nelse:\n   print(\"Negative number\")\n\n#output: Positive number"
+    },
+    {
+      "title": "Write a program to find the sum of two numbers",
+      "category": "5",
+      "details": "num1 = int(input(\"Enter Number1: \"))\n# Input1 : 21\nnum2 = int(input(\"Enter Number2: \"))\n#  Input2 : 11\nprint(\"sum of given numbers is:\", num1 + num2)\n#  Output2 : 32 "
+    },
+    {
+      "title": "Write a program to find if the given number is prime or not",
+      "category": "5",
+      "details": "num = int(input(\"enter a number: \"))\n# input: 23\nflag = False\nif num > 1:\n    for i in range(2, num):\n        if (num % i) == 0:\n            flag = True\n            break\n\nif flag:\n    print(num, \"is not a prime number\")\nelse:\n    print(num, \"is a prime number\")\n# 23 is a prime number"
+    },
+    {
+      "title": "Write a program to check if the given number is palindrome or not",
+      "category": "5",
+      "details": "num = int(input(\"Enter a number: \"))\n# Input: 12321\ntemp = num\nreverse = 0\nwhile temp > 0:\n    remainder = temp % 10\n    reverse = (reverse * 10) + remainder\n    temp = temp // 10\nif num == reverse:\n  print('Palindrome')\nelse:\n  print(\"Not Palindrome\")\n# Output: Palindrome"
+    },
+    {
+      "title": "Write a program to check if the given number is Armstrong or not",
+      "category": "5",
+      "details": "num = int(input(\"Enter a number: \"))\n# Input: 407\nsum = 0\ntemp = num\nwhile temp > 0:\n   digit = temp % 10\n   sum += digit ** 3\n   temp //= 10\nif num == sum:\n   print(num,\"is an Armstrong number\")\nelse:\n   print(num,\"is not an Armstrong number\")\n# Output: 407 is an Armstrong number"
+    },
+    {
+      "title": "Write a program to check if the given strings are anagram or not",
+      "category": "5",
+      "details": "def check(s1, s2):\n    \n    if(sorted(s1)== sorted(s2)):\n        print(\"The strings are anagrams.\")\n    else:\n        print(\"The strings aren't anagrams.\")        \n        \ns1 = input(\"Enter string1: \")\n# input1: \"listen\"\ns2 = input(\"Enter string2: \")\n# input2: \"silent\"\ncheck(s1, s2)\n# Output: the strings are anagrams."
+    },
+    {
+      "title": "Write a program to find a maximum of two numbers",
+      "category": "5",
+      "details": "def maximum(a, b):\n    \n    if a >= b:\n        return a\n    else:\n        return b\n    \na = int(input(\"Enter a number: \"))\n# input1: 2\nb = int(input(\"Enter a number: \"))\n# input2: 4\nprint(maximum(a, b))\n# output: 4"
+    },
+    {
+      "title": "Write a program to find a minimum of two numbers",
+      "category": "5",
+      "details": "def minimum(a, b):\n    \n    if a <= b:\n        return a\n    else:\n        return b\n    \na = int(input(\"Enter a number: \"))\n# input1: 2\nb = int(input(\"Enter a number: \"))\n# input2: 4\nprint(minimum(a, b))\n# output: 2"
+    },
+    {
+      "title": "Write a program to find a maximum of three numbers",
+      "category": "5",
+      "details": "def maximum(a, b, c):\n\n    if (a >= b) and (a >= c):\n        largest = a\n\n    elif (b >= a) and (b >= c):\n        largest = b\n    else:\n        largest = c\n        \n    return largest\n\n\na = int(input(\"Enter a number: \"))\n# Input1: 10\nb = int(input(\"Enter a number: \"))\n# Input2: 14\nc = int(input(\"Enter a number: \"))\n# Input3: 12\nprint(maximum(a, b, c))\n# Output: 14"
+    },
+    {
+      "title": "Write a program to find a minimum of three numbers",
+      "category": "5",
+      "details": "a = int(input('Enter first number  : '))\n# 12\nb = int(input('Enter second number : '))\n# 14\nc = int(input('Enter third number  : '))\n# 11\nsmallest = 0\nif a < b and a < c :\n    smallest = a\nif b < a and b < c :\n    smallest = b\nif c < a and c < b :\n    smallest = c\nprint(smallest, \"is the smallest of three numbers.\")\n# 11 is the smallest of three numbers."
+    },
+    {
+      "title": "Write a program to find a factorial of a number",
+      "category": "5",
+      "details": "num = int(input(\"Enter a number: \"))\n# 7\nfactorial = 1\nif num < 0:\n   print(\"Sorry, factorial does not exist for negative numbers\")\nelif num == 0:\n   print(\"The factorial of 0 is 1\")\nelse:\n   for i in range(1,num + 1):\n       factorial = factorial*i\n   print(\"The factorial of\",num,\"is\",factorial)\n   # 5040"
+    },
+    {
+      "title": "Write a program to find a fibonacci of a number",
+      "category": "5",
+      "details": "nterms = int(input(\"How many terms? \"))\n# 7\nn1, n2 = 0, 1\ncount = 0\n\nif nterms <= 0:\n   print(\"Please enter a positive integer\")\nelif nterms == 1:\n   print(\"Fibonacci sequence upto\",nterms,\":\")\n   print(n1)\nelse:\n   print(\"Fibonacci sequence:\")\n   while count < nterms:\n       print(n1)\n       nth = n1 + n2\n       n1 = n2\n       n2 = nth\n       count += 1\n# Fibonacci sequence:\n# 0\n# 1\n# 1\n# 2\n# 3\n# 5\n# 8"
+    },
+    {
+      "title": "Write a program to find GCD of two numbers",
+      "category": "5",
+      "details": "def gcd(a, b):\n\n    if (a == 0):\n        return b\n    if (b == 0):\n        return a\n\n    if (a == b):\n        return a\n\n    if (a > b):\n        return gcd(a-b, b)\n    return gcd(a, b-a)\n\na = 98\nb = 56\nif(gcd(a, b)):\n    print('GCD of', a, 'and', b, 'is', gcd(a, b))\nelse:\n    print('not found')"
+    }
+  ]
+}
